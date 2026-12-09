@@ -21,5 +21,8 @@
   conflict at the top of de/fr/it.json: keep both lines, rerun `i18n.mjs extract` (sorts messages.json).
 - The e2e test "customers … priced per customer" (journey.spec.ts ~l.639, expects "300") and "git: a token for creating branches
   from issues" (60 s timeout) are flaky: `gh run rerun <id> --failed` before blaming a PR.
+  "workflow rules ask for what a status needs" (dragTo on the board) also flaked (2026-12-09): the board/backlog
+  drag handlers read React state that isn't rendered yet on a quick drop; a ref-based fix was made then.
+- Run e2e locally: build web + `cargo build -p taskcraft`, then `cd e2e && CI=1 npx playwright test --reporter=line` (~3 min).
 - No git identity is set in the environment. Earlier sessions committed with `-c user.name=… -c user.email=…` as the repo owner.
 - New @tiptap/* packages: install the exact version the others are on (`npm install @tiptap/x@3.33.1`); a caret range pulls a newer core and npm fails with ERESOLVE.
