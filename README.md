@@ -60,7 +60,7 @@ One binary, PostgreSQL, optional S3. Built with the same stack as WikiCraft.
 - **Approvals**: a status can wait for a decision — approvers from people, teams, project roles,
   a person field, the assignee, the reporter or the requester (on the portal); several steps in
   sequence or in parallel; quorums (one, all, a number, a share); decisions on the issue, from
-  *Waiting for your approval* or from the e-mail's link, with a comment or handed to someone
+  *Waiting for my approval* or from the e-mail's link, with a comment or handed to someone
   else; substitutes for people away; reminders and timeouts; the approved and rejected moves
   follow the decision and can't be taken by hand; TQL `approval = pending`, `approver = me()`;
   automation triggers; service-level clocks that pause; history and audit log
@@ -83,7 +83,7 @@ One binary, PostgreSQL, optional S3. Built with the same stack as WikiCraft.
   into the sidebar, and **subscriptions**: a filter's results e-mailed on a schedule
 - **Timeline**: epics and issues on a calendar, drag to reschedule, dependency arrows with
   conflict warnings; **Calendar**: issues by due or start date, drag to another day
-- **Your work**: assigned, recently viewed, watching, reported, finished; activity of your projects
+- **My work**: assigned, recently viewed, watching, reported, finished; activity of your projects
 - **Time off**: absences (whole or half days; why only for the person and admins) with a
   substitute who hears about new assignments and missed goals; public holidays per region
   calendar; "away until …" in pickers, mentions, the portfolio and the calendar; each sprint's
